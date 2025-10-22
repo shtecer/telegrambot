@@ -1,0 +1,3 @@
+databaseChangeLog:
+  - include:
+      file: db/create-notification-table.yaml
